@@ -24,7 +24,7 @@ Here is the complete list of available Mixi Decks categorized by domain. Click o
 ### I. The Core Synthesis Collection
 | Deck | Description | Architecture |
 |---|---|---|
-| **[Turbo303](./Turbo303)** | Hardware-style TB-303 emulator | Rust / WASM |
+| **[Turbo303](https://github.com/fabriziosalmi/mixi/tree/main/src/decks/turbobass)** | Hardware-style TB-303 emulator | Rust / WASM |
 | **[TurboSynth](./TurboSynth)** | Subtractive poly/mono synthesizer | Rust / WASM |
 | **[TurboFM](./TurboFM)** | 4-Operator FM synthesizer | Rust / WASM |
 | **[TurboVox](./TurboVox)** | Synthetic vocal/formant generator | Rust / WASM |
@@ -33,7 +33,7 @@ Here is the complete list of available Mixi Decks categorized by domain. Click o
 | Deck | Description | Architecture |
 |---|---|---|
 | **[TurboFire](./TurboFire)** | Procedural ASMR ambient fire generator | Native WebAudio |
-| **[TurboRadio](./TurboRadio)** | Icecast/Shoutcast stream capturer | Native WebAudio |
+| **TurboRadio** | Icecast/Shoutcast stream capturer | Native WebAudio |
 | **[TurboCam](./TurboCam)** | Optical Flow Theremin movement sensor | Computer Vision |
 | **[TurboNews](./TurboNews)** | Cyberpunk text marquee and RSS scraper | DOM / Fetch |
 
