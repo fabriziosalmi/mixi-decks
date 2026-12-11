@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: "If you use mixi-decks in research, benchmarks, or production documentation, please cite it as below."
+title: "mixi-decks"
+abstract: "Drop-in plugins for the Mixi platform"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/mixi-decks"
+url: "https://github.com/fabriziosalmi/mixi-decks"
+license: "MIT"
+version: "0.4.0"
+date-released: "2026-04-08"
+keywords:
+  - "audio-plugins"
+  - "rust"
+  - "typescript"
+  - "wasm"
+  - "web-audio"
+  - "audio"
+  - "audio-dsp"
+  - "music-technology"
+  - "open-source"
